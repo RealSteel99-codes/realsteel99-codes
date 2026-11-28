@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "They rewarded me evil for good to the spoiling of my soul." — *Psalms 35:12*
+Bible verse of today: "For he that is called in the Lord, being a servant, is the Lord’s freeman: likewise also he that is called, being free, is Christ’s servant." — *I Corinthians 7:22*
 
 <!-- this is broken, will fix 
 div align="center"> 
