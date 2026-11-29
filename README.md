@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "For he that is called in the Lord, being a servant, is the Lord’s freeman: likewise also he that is called, being free, is Christ’s servant." — *I Corinthians 7:22*
+Bible verse of today: "Let the husband render to the wife due benevolence: and likewise also the wife to the husband." — *I Corinthians 7:3*
 
 <!-- this is broken, will fix 
 div align="center"> 
