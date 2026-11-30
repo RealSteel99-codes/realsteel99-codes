@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Let the husband render to the wife due benevolence: and likewise also the wife to the husband." — *I Corinthians 7:3*
+Bible verse of today: "And I said to the angel that talked with me, What be these? And he answered me, These are the horns which have scattered Judah, Israel, and Jerusalem." — *Zechariah 1:19*
 
 <!-- this is broken, will fix 
 div align="center"> 
