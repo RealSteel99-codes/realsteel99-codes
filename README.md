@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And I said to the angel that talked with me, What be these? And he answered me, These are the horns which have scattered Judah, Israel, and Jerusalem." — *Zechariah 1:19*
+Bible verse of today: "And the keeper of the prison awaking out of his sleep, and seeing the prison doors open, he drew out his sword, and would have killed himself, supposing that the prisoners had been fled." — *Acts 16:27*
 
 <!-- this is broken, will fix 
 div align="center"> 
