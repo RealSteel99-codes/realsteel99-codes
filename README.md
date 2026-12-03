@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And the keeper of the prison awaking out of his sleep, and seeing the prison doors open, he drew out his sword, and would have killed himself, supposing that the prisoners had been fled." — *Acts 16:27*
+Bible verse of today: "For there is truly a cancellation of the commandment going before for the weakness and unprofitableness thereof." — *Hebrews 7:18*
 
 <!-- this is broken, will fix 
 div align="center"> 
