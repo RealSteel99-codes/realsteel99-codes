@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "For there is truly a cancellation of the commandment going before for the weakness and unprofitableness thereof." — *Hebrews 7:18*
+Bible verse of today: "Be not afraid of their faces: for I am with you to deliver you, says the LORD." — *Jeremiah 1:8*
 
 <!-- this is broken, will fix 
 div align="center"> 
