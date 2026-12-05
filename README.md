@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Be not afraid of their faces: for I am with you to deliver you, says the LORD." — *Jeremiah 1:8*
+Bible verse of today: "So Jonah went out of the city, and sat on the east side of the city, and there made him a booth, and sat under it in the shadow, till he might see what would become of the city." — *Jonah 4:5*
 
 <!-- this is broken, will fix 
 div align="center"> 
