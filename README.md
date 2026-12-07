@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Our soul is exceedingly filled with the scorning of those that are at ease, and with the contempt of the proud." — *Psalms 123:4*
+Bible verse of today: "They of Persia and of Lud and of Phut were in your army, your men of war: they hanged the shield and helmet in you; they set forth your comeliness." — *Ezekiel 27:10*
 
 <!-- this is broken, will fix 
 div align="center"> 
