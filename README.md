@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "They of Persia and of Lud and of Phut were in your army, your men of war: they hanged the shield and helmet in you; they set forth your comeliness." — *Ezekiel 27:10*
+Bible verse of today: "All these were the sons of Heman the king’s seer in the words of God, to lift up the horn. And God gave to Heman fourteen sons and three daughters." — *I Chronicles 25:5*
 
 <!-- this is broken, will fix 
 div align="center"> 
