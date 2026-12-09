@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "All these were the sons of Heman the king’s seer in the words of God, to lift up the horn. And God gave to Heman fourteen sons and three daughters." — *I Chronicles 25:5*
+Bible verse of today: "And the border was drawn there, and compassed the corner of the sea southward, from the hill that lies before Bethhoron southward; and the goings out thereof were at Kirjathbaal, which is Kirjathjearim, a city of the children of Judah: this was the west quarter." — *Joshua 18:14*
 
 <!-- this is broken, will fix 
 div align="center"> 
