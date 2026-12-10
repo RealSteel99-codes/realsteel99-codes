@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And the border was drawn there, and compassed the corner of the sea southward, from the hill that lies before Bethhoron southward; and the goings out thereof were at Kirjathbaal, which is Kirjathjearim, a city of the children of Judah: this was the west quarter." — *Joshua 18:14*
+Bible verse of today: "Therefore thus says the Lord GOD; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey." — *Ezekiel 36:5*
 
 <!-- this is broken, will fix 
 div align="center"> 
