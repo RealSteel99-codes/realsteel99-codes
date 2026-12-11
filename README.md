@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Therefore thus says the Lord GOD; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey." — *Ezekiel 36:5*
+Bible verse of today: "It is also written in your law, that the testimony of two men is true." — *John 8:17*
 
 <!-- this is broken, will fix 
 div align="center"> 
