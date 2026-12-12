@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "It is also written in your law, that the testimony of two men is true." — *John 8:17*
+Bible verse of today: "For they came up with their cattle and their tents, and they came as grasshoppers for multitude; for both they and their camels were without number: and they entered into the land to destroy it." — *Judges 6:5*
 
 <!-- this is broken, will fix 
 div align="center"> 
