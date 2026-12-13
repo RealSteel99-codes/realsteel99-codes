@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "For they came up with their cattle and their tents, and they came as grasshoppers for multitude; for both they and their camels were without number: and they entered into the land to destroy it." — *Judges 6:5*
+Bible verse of today: "In the same day also will I punish all those that leap on the threshold, which fill their masters’ houses with violence and deceit." — *Zephaniah 1:9*
 
 <!-- this is broken, will fix 
 div align="center"> 
