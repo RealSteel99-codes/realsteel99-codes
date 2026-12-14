@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "In the same day also will I punish all those that leap on the threshold, which fill their masters’ houses with violence and deceit." — *Zephaniah 1:9*
+Bible verse of today: "Then Peter arose and went with them. When he was come, they brought him into the upper chamber: and all the widows stood by him weeping, and showing the coats and garments which Dorcas made, while she was with them." — *Acts 9:39*
 
 <!-- this is broken, will fix 
 div align="center"> 
