@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Then Peter arose and went with them. When he was come, they brought him into the upper chamber: and all the widows stood by him weeping, and showing the coats and garments which Dorcas made, while she was with them." — *Acts 9:39*
+Bible verse of today: "And Samson said to her, If they bind me with seven green thongs that were never dried, then shall I be weak, and be as another man." — *Judges 16:7*
 
 <!-- this is broken, will fix 
 div align="center"> 
