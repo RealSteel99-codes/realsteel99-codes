@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And Samson said to her, If they bind me with seven green thongs that were never dried, then shall I be weak, and be as another man." — *Judges 16:7*
+Bible verse of today: "Therefore it shall be when you be gone over Jordan, that you shall set up these stones, which I command you this day, in mount Ebal, and you shall plaster them with plaster." — *Deuteronomy 27:4*
 
 <!-- this is broken, will fix 
 div align="center"> 
