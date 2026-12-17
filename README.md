@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Therefore it shall be when you be gone over Jordan, that you shall set up these stones, which I command you this day, in mount Ebal, and you shall plaster them with plaster." — *Deuteronomy 27:4*
+Bible verse of today: "Yes, brother, let me have joy of you in the Lord: refresh my bowels in the Lord." — *Philemon 1:20*
 
 <!-- this is broken, will fix 
 div align="center"> 
