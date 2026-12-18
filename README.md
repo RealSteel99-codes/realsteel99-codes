@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Yes, brother, let me have joy of you in the Lord: refresh my bowels in the Lord." — *Philemon 1:20*
+Bible verse of today: "So all the cities for the children of Merari by their families, which were remaining of the families of the Levites, were by their lot twelve cities." — *Joshua 21:40*
 
 <!-- this is broken, will fix 
 div align="center"> 
