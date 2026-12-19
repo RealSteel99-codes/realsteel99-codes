@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "So all the cities for the children of Merari by their families, which were remaining of the families of the Levites, were by their lot twelve cities." — *Joshua 21:40*
+Bible verse of today: "Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air: and so shall we ever be with the Lord." — *I Thessalonians 4:17*
 
 <!-- this is broken, will fix 
 div align="center"> 
