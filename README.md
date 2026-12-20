@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air: and so shall we ever be with the Lord." — *I Thessalonians 4:17*
+Bible verse of today: "Hear you therefore the parable of the sower." — *Matthew 13:18*
 
 <!-- this is broken, will fix 
 div align="center"> 
