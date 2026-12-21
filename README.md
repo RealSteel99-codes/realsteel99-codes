@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Hear you therefore the parable of the sower." — *Matthew 13:18*
+Bible verse of today: "And Joshua said to all the people, Behold, this stone shall be a witness to us; for it has heard all the words of the LORD which he spoke to us: it shall be therefore a witness to you, lest you deny your God." — *Joshua 24:27*
 
 <!-- this is broken, will fix 
 div align="center"> 
