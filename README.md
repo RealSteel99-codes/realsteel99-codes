@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "But if from there you shall seek the LORD your God, you shall find him, if you seek him with all your heart and with all your soul." — *Deuteronomy 4:29*
+Bible verse of today: "And as soon as she saw them with her eyes, she doted on them, and sent messengers to them into Chaldea." — *Ezekiel 23:16*
 
 <!-- this is broken, will fix 
 div align="center"> 
