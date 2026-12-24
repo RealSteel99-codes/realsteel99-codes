@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And as soon as she saw them with her eyes, she doted on them, and sent messengers to them into Chaldea." — *Ezekiel 23:16*
+Bible verse of today: "And Judah went with Simeon his brother, and they slew the Canaanites that inhabited Zephath, and utterly destroyed it. And the name of the city was called Hormah." — *Judges 1:17*
 
 <!-- this is broken, will fix 
 div align="center"> 
