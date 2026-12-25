@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And Judah went with Simeon his brother, and they slew the Canaanites that inhabited Zephath, and utterly destroyed it. And the name of the city was called Hormah." — *Judges 1:17*
+Bible verse of today: "And if a soul sin, and commit any of these things which are forbidden to be done by the commandments of the LORD; though he knew it not, yet is he guilty, and shall bear his iniquity." — *Leviticus 5:17*
 
 <!-- this is broken, will fix 
 div align="center"> 
