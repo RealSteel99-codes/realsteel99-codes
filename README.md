@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And if a soul sin, and commit any of these things which are forbidden to be done by the commandments of the LORD; though he knew it not, yet is he guilty, and shall bear his iniquity." — *Leviticus 5:17*
+Bible verse of today: "If we say, We will enter into the city, then the famine is in the city, and we shall die there: and if we sit still here, we die also. Now therefore come, and let us fall to the host of the Syrians: if they save us alive, we shall live; and if they kill us, we shall but die." — *II Kings 7:4*
 
 <!-- this is broken, will fix 
 div align="center"> 
