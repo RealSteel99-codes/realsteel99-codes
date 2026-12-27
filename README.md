@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "If we say, We will enter into the city, then the famine is in the city, and we shall die there: and if we sit still here, we die also. Now therefore come, and let us fall to the host of the Syrians: if they save us alive, we shall live; and if they kill us, we shall but die." — *II Kings 7:4*
+Bible verse of today: "And I will betroth you to me for ever; yes, I will betroth you to me in righteousness, and in judgment, and in loving kindness, and in mercies." — *Hosea 2:19*
 
 <!-- this is broken, will fix 
 div align="center"> 
