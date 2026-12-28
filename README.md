@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And I will betroth you to me for ever; yes, I will betroth you to me in righteousness, and in judgment, and in loving kindness, and in mercies." — *Hosea 2:19*
+Bible verse of today: "Likewise the people of the land shall worship at the door of this gate before the LORD in the sabbaths and in the new moons." — *Ezekiel 46:3*
 
 <!-- this is broken, will fix 
 div align="center"> 
