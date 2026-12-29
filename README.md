@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Likewise the people of the land shall worship at the door of this gate before the LORD in the sabbaths and in the new moons." — *Ezekiel 46:3*
+Bible verse of today: "And the border shall go down to Jordan, and the goings out of it shall be at the salt sea: this shall be your land with the coasts thereof round about." — *Numbers 34:12*
 
 <!-- this is broken, will fix 
 div align="center"> 
