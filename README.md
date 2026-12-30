@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And the border shall go down to Jordan, and the goings out of it shall be at the salt sea: this shall be your land with the coasts thereof round about." — *Numbers 34:12*
+Bible verse of today: "And all Israel that were round about them fled at the cry of them: for they said, Lest the earth swallow us up also." — *Numbers 16:34*
 
 <!-- this is broken, will fix 
 div align="center"> 
