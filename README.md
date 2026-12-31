@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "And all Israel that were round about them fled at the cry of them: for they said, Lest the earth swallow us up also." — *Numbers 16:34*
+Bible verse of today: "The sword of the LORD is filled with blood, it is made fat with fatness, and with the blood of lambs and goats, with the fat of the kidneys of rams: for the LORD has a sacrifice in Bozrah, and a great slaughter in the land of Idumea." — *Isaiah 34:6*
 
 <!-- this is broken, will fix 
 div align="center"> 
