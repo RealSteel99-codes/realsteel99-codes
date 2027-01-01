@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "The sword of the LORD is filled with blood, it is made fat with fatness, and with the blood of lambs and goats, with the fat of the kidneys of rams: for the LORD has a sacrifice in Bozrah, and a great slaughter in the land of Idumea." — *Isaiah 34:6*
+Bible verse of today: "Instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree: and it shall be to the LORD for a name, for an everlasting sign that shall not be cut off." — *Isaiah 55:13*
 
 <!-- this is broken, will fix 
 div align="center"> 
