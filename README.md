@@ -9,7 +9,7 @@
 
 
 
-Bible verse of today: "Instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree: and it shall be to the LORD for a name, for an everlasting sign that shall not be cut off." — *Isaiah 55:13*
+Bible verse of today: "But I say to you, That whoever is angry with his brother without a cause shall be in danger of the judgment: and whoever shall say to his brother, Raca, shall be in danger of the council: but whoever shall say, You fool, shall be in danger of hell fire." — *Matthew 5:22*
 
 <!-- this is broken, will fix 
 div align="center"> 
